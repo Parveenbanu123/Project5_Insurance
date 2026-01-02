@@ -1,46 +1,48 @@
-.title{
+.title {
   text-align: center;
   font-size: 30px;
-  color: #1976d2;
+  color: #004d40; 
   margin-bottom: 30px;
 }
- 
-.plans-container{
+
+.plans-container {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 30px;
 }
- 
-.plan-card{
+
+.plan-card {
   width: 280px;
   background: #ffffff;
   border-radius: 10px;
   padding: 20px;
   text-align: center;
-  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  box-shadow: 0 6px 12px rgba(0,77,64,0.12);
 }
- 
-.plan-card h3{
-  color: #1976d2;
+
+.plan-card h3 {
+  color: #00796b; 
   margin-bottom: 10px;
 }
- 
-.plan-card p{
+
+.plan-card p {
   font-size: 14px;
   margin: 6px 0;
+  color: #1f2933;
 }
- 
-.plan-card button{
+
+.plan-card button {
   margin-top: 15px;
   padding: 8px 15px;
   border: none;
-  background: #1976d2;
+  background: linear-gradient(135deg, #009688, #26a69a);
   color: white;
-  border-radius: 5px;
+  border-radius: 6px;
   cursor: pointer;
+  font-weight: 600;
 }
- 
-.plan-card button:hover{
-  background: #125aa0;
+
+.plan-card button:hover {
+  background: linear-gradient(135deg, #00796b, #009688);
 }

@@ -1,17 +1,25 @@
-.nav{
- display:flex;
- justify-content:space-between;
- padding:15px;
- background:#0d6efd;
- color:white;
-}
-.nav a{
- color:white;
- margin-right:15px;
- text-decoration:none;
- font-weight:bold;
-}
-.nav-right{
- font-size:20px;
- font-weight:bold;
-}
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: linear-gradient(90deg, #004d40, #00796b); 
+    color: white;
+  }
+  
+  .nav a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .nav a:hover {
+    text-decoration: underline;
+    color: #b2dfdb; 
+  }
+  
+  .nav-right {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  

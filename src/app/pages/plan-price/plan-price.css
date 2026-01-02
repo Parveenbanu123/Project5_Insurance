@@ -1,63 +1,71 @@
-.price-container{
+.price-container {
   width: 450px;
   margin: 30px auto;
   padding: 20px;
   background: #ffffff;
-  border-radius: 6px;
-  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(0,77,64,0.15);
 }
- 
-h2{
+
+h2 {
   text-align: center;
   margin-bottom: 20px;
+  color: #004d40; 
 }
- 
-.form-group{
+
+.form-group {
   margin-bottom: 15px;
 }
- 
-label{
+
+label {
   display: block;
   font-weight: 600;
   margin-bottom: 5px;
+  color: #00695c;
 }
- 
-input{
+
+input {
   width: 100%;
-  padding: 7px;
-  border: 1px solid #ccc;
-  border-radius: 4px;
+  padding: 8px;
+  border: 1px solid #b2dfdb;
+  border-radius: 6px;
 }
- 
-.radio-group{
+
+.radio-group {
   display: flex;
   gap: 20px;
 }
- 
-.radio-group label{
+
+.radio-group label {
   display: flex;
   align-items: center;
   gap: 6px;
   font-weight: normal;
 }
- 
-button{
+
+button {
   width: 100%;
   margin-top: 15px;
-  background: #0d6efd;
+  background: linear-gradient(135deg, #009688, #26a69a);
   color: white;
-  padding: 8px;
+  padding: 10px;
   border: none;
-  border-radius: 4px;
+  border-radius: 6px;
   cursor: pointer;
+  font-weight: 600;
 }
- 
-button:disabled{
+
+button:hover {
+  background: linear-gradient(135deg, #00796b, #009688);
+}
+
+button:disabled {
   background: #aaa;
   cursor: not-allowed;
 }
- 
-.result{
+
+.result {
   margin-top: 20px;
   text-align: center;
+  color: #004d40;
 }

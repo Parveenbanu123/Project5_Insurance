@@ -2,15 +2,19 @@ table {
   width: 100%;
   border-collapse: collapse;
   background: white;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  box-shadow: 0 0 10px rgba(0,77,64,0.15);
 }
- 
+
 th {
-  background: #1976d2;
+  background: linear-gradient(135deg, #004d40, #00796b); 
   color: white;
 }
- 
+
 th, td {
   padding: 12px;
   text-align: center;
+}
+
+tr:hover td {
+  background-color: #e0f2f1; 
 }
